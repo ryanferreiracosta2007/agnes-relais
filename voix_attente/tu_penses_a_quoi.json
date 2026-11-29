@@ -1,0 +1,31 @@
+{
+ "voices": {},
+ "models": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "lines": [
+  {
+   "id": "tq_sarah",
+   "sp": "X",
+   "voice": "Aoede",
+   "text": "Tu penses à quoi, là ? <long pause> Attends… Tu penses à un dentifrice ?! <long pause> Et toi, quand tu réponds « à rien », tu penses à quoi ? Dis-le en commentaire.",
+   "style": "jeune femme française de 27 ans, sketch comique TikTok de couple, voix claire, naturelle et bien articulée, jeu d'actrice expressif ; une longue pause nette entre chaque réplique ; réplique 1 douce et curieuse, un peu tendre, elle regarde son copain qui a l'air ailleurs, question simple et bien posée ; réplique 2 « attends » dit lentement, soupçonneuse, puis elle explose d'incrédulité, outrée et amusée, « dentifrice » bien net ; réplique 3 complice et joueuse face caméra, elle lance la question au spectateur avec un sourire, « à rien » bien détaché, « commentaire » bien net"
+  },
+  {
+   "id": "tq_david",
+   "sp": "X",
+   "voice": "Puck",
+   "text": "À rien. <long pause> Euh… non. Enfin… oui. <long pause> Il coûte moins de cinq euros. <long pause> Le lien est juste en dessous, sur le panier orange.",
+   "style": "homme français de 28 ans, sketch comique TikTok de couple, voix chaleureuse et naturelle, jeu d'acteur drôle ; une longue pause nette entre chaque réplique ; réplique 1 trop vite, faussement détaché, il ment très mal ; réplique 2 pris la main dans le sac, il hésite, gêné, puis il avoue avec un petit sourire coupable ; réplique 3 assumé et fier, « cinq euros » bien net ; réplique 4 complice face caméra, « en dessous » bien net, « panier » prononcé pa-nier puis « orange » bien net"
+  },
+  {
+   "id": "tq_reve",
+   "sp": "X",
+   "voice": "Puck",
+   "text": "Un dentifrice aux plantes… avec de l'extrait pur d'Al-Arak… <long pause> Sur la boîte, c'est écrit : des dents fortes, des gencives saines, et une haleine fraîche.",
+   "style": "voix intérieure d'un homme français de 28 ans qui rêvasse, comme dans une publicité de parfum romantique parodiée : voix douce, lente, rêveuse et amoureuse, presque chuchotée mais bien articulée, avec un soupir de bonheur ; « aux plantes » et « Al-Arak » (prononcé al-a-rak) bien nets ; une longue pause nette ; la deuxième phrase toujours rêveuse, trois temps bien détachés pour dents fortes, gencives saines et haleine fraîche"
+  }
+ ]
+}
