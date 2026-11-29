@@ -1,0 +1,24 @@
+{
+ "voices": {},
+ "models": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "lines": [
+  {
+   "id": "bg_ines",
+   "sp": "X",
+   "voice": "Leda",
+   "text": "Tu veux un bisou sous le gui, avec cette barbe ? <long pause> Ça pique comme un hérisson ! Refusé. <long pause> Le Philips OneBlade 360 taille, fait les contours et rase. <long pause> Il est conçu pour couper les poils, et non la peau. <long pause> Bon… d'accord. Ça passe. <long pause> Le prix, avec les coupons, est sur la fiche. <long pause> Le lien est juste en dessous, sur le panier orange. <long pause> Et toi, une barbe sous le gui : ça passe ou ça pique ? Dis-le en commentaire.",
+   "style": "jeune femme française de 25 ans, sketch comique TikTok de Noël, voix claire, vive et bien articulée, jeu d'actrice expressif ; une longue pause nette entre chaque réplique ; réplique 1 taquine et moqueuse, sourcil levé, elle parle face caméra au spectateur, « gui » bien net (prononcé « ghi ») ; réplique 2 elle recule en riant, « ça pique » dit avec une grimace, puis « refusé » sec et définitif comme un verdict ; réplique 3 enjouée et rythmée de présentatrice, « Philips » bien net, « OneBlade » prononcé à l'anglaise ouane-bléde, « trois cent soixante » bien net, trois temps nets pour taille, contours, rase ; réplique 4 posée et rassurante, « les poils » et « la peau » bien détachés ; réplique 5 d'abord hésitante et boudeuse, puis elle craque avec un sourire attendri, « ça passe » dit doucement ; réplique 6 claire et simple, « fiche » bien net ; réplique 7 complice face caméra, « en dessous » bien net, « panier » prononcé pa-nier puis « orange » bien net ; réplique 8 joueuse, elle lance la question au spectateur, « ça passe ou ça pique » bien rythmé"
+  },
+  {
+   "id": "bg_hamza",
+   "sp": "X",
+   "voice": "Fenrir",
+   "text": "Bah oui ! C'est Noël ! <long pause> Attends, attends ! J'ai une solution ! <long pause> Alors ? Ça passe ?",
+   "style": "homme français de 25 ans avec un accent du sud de la France chantant, sketch comique TikTok, jeu d'acteur exagéré, voix forte ; une longue pause nette entre chaque réplique ; réplique 1 sûr de lui et charmeur, bras ouverts, très content de lui ; réplique 2 paniqué et pressé, il court chercher quelque chose, puis fier de son idée ; réplique 3 il revient tout rasé, plein d'espoir, un peu timide, il tend la joue"
+  }
+ ]
+}
