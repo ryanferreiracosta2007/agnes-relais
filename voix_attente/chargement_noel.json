@@ -1,0 +1,24 @@
+{
+ "voices": {},
+ "models": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "lines": [
+  {
+   "id": "cn_lea",
+   "sp": "X",
+   "voice": "Zephyr",
+   "text": "Tu te prépares pour la soirée de Noël ? <long pause> Chargement… zéro pour cent. <long pause> Vingt-cinq pour cent : la douche. <long pause> Cinquante pour cent : le pull de Noël. <long pause> Quatre-vingt-dix-neuf pour cent… Bloqué ?! <long pause> Cent pour cent. Prêt pour la soirée ! <long pause> Et toi, ton dernier geste avant de sortir, c'est quoi ? Dis-le en commentaire. <long pause> Le lien est juste en dessous, sur le panier orange.",
+   "style": "jeune femme française de 25 ans, voix off d'un sketch comique TikTok qui imite une voix d'annonce de barre de chargement, claire, rapide, pétillante et bien articulée ; une longue pause nette entre chaque réplique ; réplique 1 complice et taquine, question directe au spectateur ; réplique 2 ton d'annonce automatique, « zéro pour cent » bien net ; réplique 3 et 4 ton d'annonce enjoué, les pourcentages bien nets ; réplique 5 « quatre-vingt-dix-neuf pour cent » qui ralentit puis « bloqué ?! » surpris et paniqué ; réplique 6 triomphale et joyeuse, comme une victoire ; réplique 7 complice face caméra, question au spectateur avec le sourire, « commentaire » bien net ; réplique 8 chaleureuse, « en dessous » bien net, « panier » prononcé pa-nier puis « orange » bien net"
+  },
+  {
+   "id": "cn_hamza",
+   "sp": "X",
+   "voice": "Fenrir",
+   "text": "Attends, attends ! Il manque le parfum ! <long pause> Le Confidential Private Gold, de Lattafa. <long pause> Et il coûte moins de vingt-cinq euros !",
+   "style": "jeune homme français de 26 ans avec un léger accent du sud, sketch comique TikTok, voix chaleureuse et très expressive ; une longue pause nette entre chaque réplique ; réplique 1 il réalise soudain l'oubli, paniqué et drôle, il se tape le front, « parfum » bien net ; réplique 2 fier et un peu frimeur, il présente le flacon doré, « Confidential Private Gold » prononcé à l'anglaise, « Lattafa » bien net ; réplique 3 enthousiaste et complice, « moins de vingt-cinq euros » bien net"
+  }
+ ]
+}
