@@ -1,0 +1,24 @@
+{
+ "voices": {},
+ "models": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "lines": [
+  {
+   "id": "vf_sarah",
+   "sp": "X",
+   "voice": "Aoede",
+   "text": "Vrai ou faux : cette tondeuse rase d'aussi près qu'une lame classique ? <long pause> Faux ! Le Philips OneBlade 360 ne rase pas d'aussi près, et ça préserve la peau. <long pause> Question deux : il passe sous l'eau ? <long pause> Vrai ! Il est étanche. <long pause> Dernière question : il glisse même à contre-sens ? <long pause> Vrai ! Sa lame glisse en douceur, même à contre-sens. <long pause> Il taille, fait les contours et rase. <long pause> Le prix, avec les coupons, est sur la fiche. <long pause> Le lien est juste en dessous, sur le panier orange. <long pause> Et toi, tu as eu combien de bonnes réponses sur trois ? Dis-le en commentaire.",
+   "style": "jeune femme française de 26 ans, animatrice de jeu télévisé façon quiz, voix claire, pétillante et très bien articulée, rythme rapide ; une longue pause nette entre chaque réplique ; réplique 1 énergique et joueuse, elle lance la question face caméra au spectateur, « vrai ou faux » bien détaché, « lame classique » bien net ; réplique 2 « Faux ! » lancé fort comme un buzzer de jeu, puis explication enjouée, « Philips » bien net, « OneBlade » prononcé à l'anglaise ouane-bléde, « trois cent soixante » bien net, « préserve la peau » doux et rassurant ; réplique 3 vive et taquine, « sous l'eau » bien net ; réplique 4 « Vrai ! » triomphal, « étanche » bien net ; réplique 5 suspense de fin de jeu, un peu plus lente, « à contre-sens » bien net ; réplique 6 « Vrai ! » ravi, puis posé, « en douceur » bien net ; réplique 7 rythmée en trois temps nets ; réplique 8 claire et simple, « fiche » bien net ; réplique 9 complice face caméra, « en dessous » bien net, « panier » prononcé pa-nier puis « orange » bien net ; réplique 10 joueuse, elle lance le défi au spectateur, « sur trois » bien net"
+  },
+  {
+   "id": "vf_hamza",
+   "sp": "X",
+   "voice": "Fenrir",
+   "text": "Vrai ! Évidemment ! <long pause> Ah… bon. <long pause> Faux ! Jamais de la vie ! <long pause> Euh… vrai ?",
+   "style": "homme français de 25 ans avec un accent du sud de la France chantant, candidat de jeu télévisé trop sûr de lui, sketch comique TikTok, jeu d'acteur exagéré, voix forte ; une longue pause nette entre chaque réplique ; réplique 1 il tape sur le buzzer, archi sûr de lui, presque arrogant ; réplique 2 déçu et vexé, tout petit, il baisse les yeux ; réplique 3 de nouveau très sûr de lui, il crie « Faux ! » puis « jamais de la vie » en se moquant ; réplique 4 hésitant, tout timide, il ne sait plus, petite voix qui monte à la fin comme une question"
+  }
+ ]
+}
