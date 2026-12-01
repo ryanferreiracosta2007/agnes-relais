@@ -1,0 +1,24 @@
+{
+ "voices": {},
+ "models": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "lines": [
+  {
+   "id": "ec_ines",
+   "sp": "X",
+   "voice": "Leda",
+   "text": "Tu connais l'échange de cadeaux à cinq euros ? <long pause> Chacun apporte le même petit cadeau pour tout le monde. <long pause> Hamza, tu as apporté quoi ? <long pause> Un dentifrice ?! <long pause> Bon… en vrai, on s'en sert tous les jours. <long pause> Et toi, tu apporterais quoi ? Dis-le en commentaire.",
+   "style": "jeune femme française de 25 ans, sketch comique TikTok de Noël entre amis, voix claire, vive et bien articulée, jeu d'actrice expressif ; une longue pause nette entre chaque réplique ; réplique 1 complice et curieuse, elle parle face caméra au spectateur, « cinq euros » bien net ; réplique 2 explicative et enjouée, rythmée ; réplique 3 elle se tourne vers son ami, impatiente et amusée ; réplique 4 choquée et outrée, voix qui monte, « dentifrice » bien net ; réplique 5 elle hésite, soupire, puis admet en souriant, un peu vaincue ; réplique 6 joueuse, elle lance la question au spectateur, « commentaire » bien net"
+  },
+  {
+   "id": "ec_hamza",
+   "sp": "X",
+   "voice": "Fenrir",
+   "text": "Un dentifrice pour chacun ! <long pause> Le Miswak de Dabur : aux plantes, avec de l'extrait pur d'Al-Arak. <long pause> Sur la boîte, c'est écrit : dents fortes, gencives saines, haleine fraîche. <long pause> Et il coûte moins de cinq euros. <long pause> Le lien est juste en dessous, sur le panier orange.",
+   "style": "homme français de 25 ans avec un accent du sud de la France chantant, sketch comique TikTok, jeu d'acteur exagéré, voix forte ; une longue pause nette entre chaque réplique ; réplique 1 très fier de lui, il vide son sac de cadeaux sur la table ; réplique 2 ton de vendeur passionné, « Miswak » prononcé mis-ouak, « Dabur » prononcé da-bour, « Al-Arak » bien détaché ; réplique 3 il lit la boîte, trois temps nets pour dents fortes, gencives saines, haleine fraîche ; réplique 4 triomphant, « moins de cinq euros » bien net ; réplique 5 complice face caméra, « en dessous » bien net, « panier » prononcé pa-nier puis « orange » bien net"
+  }
+ ]
+}
