@@ -1,0 +1,24 @@
+{
+ "voices": {},
+ "models": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-3.8-flash-lite-tts"
+ ],
+ "lines": [
+  {
+   "id": "pn_sarah",
+   "sp": "X",
+   "voice": "Aoede",
+   "text": "Allez David, dis ta phrase de chaque Noël. <long pause> Tu dis ça chaque année. <long pause> Et chaque année, le vingt-quatre décembre, tu cours partout. <long pause> Attends… tu as vraiment déjà le cadeau ?! <long pause> Bon… pour une fois, bravo. <long pause> Et toi, ta phrase de chaque Noël, c'est quoi ? Dis-le en commentaire.",
+   "style": "jeune femme française de 26 ans, sketch comique TikTok de Noël entre amis, voix claire, vive et très bien articulée, jeu d'actrice expressif ; une longue pause nette entre chaque réplique ; réplique 1 taquine et moqueuse, elle tend le micro, elle sait déjà ce qu'il va dire, « David » bien net ; réplique 2 blasée, sèche, elle lève les yeux au ciel ; réplique 3 moqueuse, elle raconte en se retenant de rire, « vingt-quatre décembre » bien détaché, « tu cours partout » rapide ; réplique 4 sincèrement choquée, elle n'y croit pas, montée de voix sur « déjà le cadeau » ; réplique 5 d'abord hésitante puis un petit sourire impressionné, « bravo » dit doucement ; réplique 6 joueuse, elle se tourne vers le spectateur et lui lance la question, « commentaire » bien net"
+  },
+  {
+   "id": "pn_david",
+   "sp": "X",
+   "voice": "Puck",
+   "text": "Cette année, j'achète les cadeaux en avance ! <long pause> Pas cette fois ! Regarde : c'est déjà fait. <long pause> Le Confidential Private Gold, de Lattafa. Tout doré, et il coûte moins de vingt-cinq euros. <long pause> Le lien est juste en dessous, sur le panier orange.",
+   "style": "homme français de 27 ans, sketch comique TikTok, jeu d'acteur exagéré, voix forte et enjouée ; une longue pause nette entre chaque réplique ; réplique 1 solennel et très fier, main sur le cœur, comme une promesse officielle ; réplique 2 triomphant, il sort quelque chose de derrière son dos, « déjà fait » dit avec un grand sourire ; réplique 3 fier présentateur, « Confidential Private Gold » prononcé à l'anglaise bien net, « Lattafa » bien net, « moins de vingt-cinq euros » clair et posé ; réplique 4 complice face caméra, « en dessous » bien net, « panier » prononcé pa-nier puis « orange » bien net"
+  }
+ ]
+}
